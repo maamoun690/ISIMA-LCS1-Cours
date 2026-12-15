@@ -11,13 +11,14 @@ Feel free to use everything here.
 ```
 .
 ├── Semestre1/
-│   ├── Algebre/
-│   ├── Analyse/
-│   ├── Cours-ASD-en-C/
+│   ├── Technologies-Web/
+│   ├── Math-pour-l'info/
+│   ├── ASD/
 │   ├── Logique_Formelle/
-│   ├── Multimedia/
-│   ├── Systeme_d'exploitation/
-│   └── Systems_Logique_&_Architecture_des_Ordinateurs/
+│   ├── Architecture-des-ordinateurs/
+│   ├── Systemes_d'exploitation/
+│   ├── Study-skills/   
+│   └── Python/
 └── Semestre2/
     └── ...
 ```
@@ -32,7 +33,7 @@ Each subject folder may contain:
 
 **Download everything:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/ISIMA-L1-Info-Cours.git
+git clone https://github.com/maamoun690/ISIMA-LCS1-Cours.git
 ```
 
 **Download a single file:** open it on GitHub and click the download button.
