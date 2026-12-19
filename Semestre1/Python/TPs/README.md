@@ -16,8 +16,3 @@ Les TPs de Python sont réalisés par nos professeurs sur la plateforme suivante
 - Si tu as perdu ton accès, demande à ton professeur de Python.
 - Refais les exercices plusieurs fois pour bien les maîtriser.
 
-## Contenu de ce dossier
-
-Les sujets de TP en PDF (si disponibles) peuvent être ajoutés ici.
-
-Le support de cours (notebook) se trouve dans le dossier `../Cours`.
