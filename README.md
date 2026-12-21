@@ -18,6 +18,7 @@ Feel free to use everything here.
 │   ├── Architecture-des-ordinateurs/
 │   ├── Systemes_d'exploitation/
 │   ├── Study-skills/   
+│   ├── Probabilités/   
 │   └── Python/
 └── Semestre2/
     └── ...
