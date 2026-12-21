@@ -19,6 +19,7 @@ Feel free to use everything here.
 │   ├── Systemes_d'exploitation/
 │   ├── Study-skills/   
 │   ├── Probabilités/   
+│   ├── Français/   
 │   └── Python/
 └── Semestre2/
     └── ...
